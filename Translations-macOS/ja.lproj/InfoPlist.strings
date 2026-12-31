@@ -6,11 +6,11 @@
 "MDItemKeywords" = "圧縮, 解凍, 抽出, アーカイバ, アンアーカイバ, 展開, 暗号化, 復号, アーカイブ, ファイル";
 
 /* Access request descriptions */
-"NSDesktopFolderUsageDescription" = "Kekaがファイルを操作するには、\"デスクトップ\"へのアクセス権が必要です。";
-"NSDocumentsFolderUsageDescription" = "Kekaがファイルを操作するには、\"書類\"へのアクセス権が必要です。";
-"NSDownloadsFolderUsageDescription" = "Kekaがファイルを操作するには、\"ダウンロード\"へのアクセス権が必要です。";
-"NSNetworkVolumesUsageDescription" = "Kekaがファイルを操作するには、\"ネットワークボリューム\"へのアクセス権が必要です。";
-"NSRemovableVolumesUsageDescription" = "Keka がファイルを操作するには、\"リムーバブルボリューム\"へのアクセス権が必要です。";
+"NSDesktopFolderUsageDescription" = "Kekaがファイルを操作するには、“デスクトップ”へのアクセス権が必要です。";
+"NSDocumentsFolderUsageDescription" = "Kekaがファイルを操作するには、“書類”へのアクセス権が必要です。";
+"NSDownloadsFolderUsageDescription" = "Kekaがファイルを操作するには、“ダウンロード”へのアクセス権が必要です。";
+"NSNetworkVolumesUsageDescription" = "Kekaがファイルを操作するには、“ネットワークボリューム”へのアクセス権が必要です。";
+"NSRemovableVolumesUsageDescription" = "Keka がファイルを操作するには、“リムーバブルボリューム”へのアクセス権が必要です。";
 
 /* File types */
 "7Z Archive" = "7Zアーカイブ";

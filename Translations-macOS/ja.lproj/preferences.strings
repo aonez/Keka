@@ -45,7 +45,7 @@
 "263.title" = "項目ごとにアーカイブ";
 
 /* Class = "NSButtonCell"; title = "Show file in Finder after compression"; ObjectID = "264"; */
-"264.title" = "圧縮後にFinderでファイルを表示";
+"264.title" = "圧縮後にFinderにファイルを表示";
 
 /* Class = "NSButtonCell"; title = "Exclude Mac resource forks (eg: .DS_Store)"; ObjectID = "265"; */
 "265.title" = "Macのリソースフォークを含めない（例: .DS_Store）";
@@ -84,7 +84,7 @@
 "360.title" = "展開先の場所:";
 
 /* Class = "NSButtonCell"; title = "Show content in Finder after extraction"; ObjectID = "361"; */
-"361.title" = "展開後にFinderでファイルを表示";
+"361.title" = "展開後にFinderにファイルを表示";
 
 /* Class = "NSButtonCell"; title = "Move compressed file(s) to Trash after extraction"; ObjectID = "362"; */
 "362.title" = "展開後に元のファイルをゴミ箱に入れる";
@@ -114,7 +114,7 @@
 "453.title" = "なし";
 
 /* Class = "NSButtonCell"; title = "Show \"compress contents of folder\" items"; ObjectID = "0Am-9a-jtM"; */
-"0Am-9a-jtM.title" = "\"フォルダの圧縮コンテンツ\"を表示";
+"0Am-9a-jtM.title" = "“フォルダの圧縮コンテンツ”を表示";
 
 /* Class = "NSButtonCell"; title = "Rename the recognized extension from the subfolder"; ObjectID = "1TK-Zy-623"; */
 "1TK-Zy-623.title" = "展開後のサブフォルダ名から認識された拡張子を取り除く";
@@ -153,7 +153,7 @@
 "9ul-2H-k9o.title" = "新規詳細ウインドウでデフォルトのパスワードを使用";
 
 /* Class = "NSButtonCell"; title = "Show \"encrypt with default password\" items"; ObjectID = "AU8-I0-71W"; */
-"AU8-I0-71W.title" = "\"デフォルトのパスワードで暗号化\"する項目を表示";
+"AU8-I0-71W.title" = "“デフォルトのパスワードで暗号化”する項目を表示";
 
 /* Class = "NSButtonCell"; title = "Create solid archives if possible"; ObjectID = "B4J-qZ-sDA"; */
 "B4J-qZ-sDA.title" = "可能な場合はソリッドアーカイブを作成";
@@ -213,7 +213,7 @@
 "JxT-Nq-8Z5.title" = "外部ボリュームへのアクセスを有効にすると、USBやThunderboltドライブなどの外部ストレージでKekaを使用することができます。";
 
 /* Class = "NSTextFieldCell"; title = "Lower priority results in longer times. The lowest priority on Apple Silicon equipped Macs will only use \"Efficiency\" cores, resulting in longer but more energy efficient tasks.\nAlready running tasks priority will not be modified."; ObjectID = "Jyq-vC-L5r"; */
-"Jyq-vC-L5r.title" = "優先順位が低いほど処理時間が長くなります。Appleシリコン搭載Macで優先順位を最低に設定すると、\"高効率\"コアのみが使用されるため、処理時間は長くなりますがエネルギー効率は向上します。\n実行中のタスクの優先順位は変更されません。";
+"Jyq-vC-L5r.title" = "優先順位が低いほど処理時間が長くなります。Appleシリコン搭載Macで優先順位を最低に設定すると、“高効率”コアのみが使用されるため、処理時間は長くなりますがエネルギー効率は向上します。\n実行中のタスクの優先順位は変更されません。";
 
 /* Class = "NSTextFieldCell"; title = "Queue compression operations:"; ObjectID = "K5h-j5-bss"; */
 "K5h-j5-bss.title" = "キューの圧縮操作:";
@@ -273,7 +273,7 @@
 "ZiK-jD-TLq.title" = "高い";
 
 /* Class = "NSButtonCell"; title = "Use \"Open with Keka\" as the primary item action"; ObjectID = "a5e-FP-sDv"; */
-"a5e-FP-sDv.title" = "\"Kekaで開く\"を主な項目のアクションに使用";
+"a5e-FP-sDv.title" = "“Kekaで開く”を主な項目のアクションに使用";
 
 /* Class = "NSButtonCell"; title = "Show the password"; ObjectID = "aOv-6b-JlO"; */
 "aOv-6b-JlO.title" = "パスワードを表示";
@@ -366,7 +366,7 @@
 "vWb-gb-JBD.title" = "このパスワードは、Finder機能拡張のメニューから使用することもできます。";
 
 /* Class = "NSTextFieldCell"; title = "The Finder Extension needs to be enabled in the  System Preferences, Extensions configuration."; ObjectID = "wgz-2S-eXI"; */
-"wgz-2S-eXI.title" = "Finder機能拡張は、 システム設定の\"機能拡張\"で有効にする必要があります。";
+"wgz-2S-eXI.title" = "Finder機能拡張は、システム設定の“機能拡張”で有効にする必要があります。";
 
 /* Class = "NSTextFieldCell"; title = "Most operations use multiple threads. That means faster operations but also more power consumption and heat."; ObjectID = "xyb-eH-aiy"; */
 "xyb-eH-aiy.title" = "多くの操作でマルチスレッドを使用します。操作は速くなりますが、消費電力や発熱が大きくなります。";

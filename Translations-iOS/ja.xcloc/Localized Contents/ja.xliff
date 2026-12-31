@@ -321,7 +321,7 @@
       </trans-unit>
       <trans-unit id="%@ of &quot;%@&quot; failed" xml:space="preserve">
         <source>%@ of "%@" failed</source>
-        <target state="translated">%@（”%@”の）に失敗しました</target>
+        <target state="translated">%@（“%@”の）に失敗しました</target>
         <note>_OPERATION_ of "_FILENAME_" failed</note>
       </trans-unit>
       <trans-unit id="%@ of %@ item" xml:space="preserve">
@@ -686,7 +686,7 @@
       </trans-unit>
       <trans-unit id="Disable &quot;%@&quot; if you prefer to use a default configuration." xml:space="preserve">
         <source>Disable "%@" if you prefer to use a default configuration.</source>
-        <target state="translated">デフォルトの設定を使用する場合は"%@"を無効にします。</target>
+        <target state="translated">デフォルトの設定を使用する場合は“%@”を無効にします。</target>
         <note>No comment provided by engineer.</note>
       </trans-unit>
       <trans-unit id="Dismiss" xml:space="preserve">
@@ -747,7 +747,7 @@
       <trans-unit id="Enter the password for the file&#10;&quot;%@&quot;" xml:space="preserve">
         <source>Enter the password for the file
 "%@"</source>
-        <target state="translated">ファイル”%@”のパスワードを入力</target>
+        <target state="translated">ファイル“%@”のパスワードを入力</target>
         <note>No comment provided by engineer.</note>
       </trans-unit>
       <trans-unit id="Exclude Mac resource forks" xml:space="preserve">
@@ -997,7 +997,7 @@
       </trans-unit>
       <trans-unit id="Password for &quot;%@&quot;" xml:space="preserve">
         <source>Password for "%@"</source>
-        <target state="translated">"%@"のパスワード</target>
+        <target state="translated">“%@”のパスワード</target>
         <note>No comment provided by engineer.</note>
       </trans-unit>
       <trans-unit id="Password needed" xml:space="preserve">
@@ -1289,7 +1289,7 @@ You can give access to the rest of the files or the parent folder.</source>
       </trans-unit>
       <trans-unit id="Unable to browse &quot;%@&quot;" xml:space="preserve">
         <source>Unable to browse "%@"</source>
-        <target state="translated">"%@"をブラウズできません</target>
+        <target state="translated">“%@”をブラウズできません</target>
         <note>No comment provided by engineer.</note>
       </trans-unit>
       <trans-unit id="Unable to delete the file" xml:space="preserve">
