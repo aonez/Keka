@@ -9,5 +9,5 @@
 "Encrypt with the default password to..." = "デフォルトのパスワードで暗号化…";
 "Extract here" = "ここに展開";
 "Extract to..." = "展開…";
-"Extract to \"%@\"" = "\"%@\"に展開";
+"Extract to \"%@\"" = "“%@”に展開";
 "Compress with Keka" = "Kekaで圧縮";
