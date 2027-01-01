@@ -14,6 +14,6 @@
 
 /* Software update connection: */
 "SoftwareUpdatePurpose" = "Keka vyhledává aktualizace na serverech u.keka.io nebo update.keka.io.";
-"SoftwareUpdateDenyConsequences" = "Pokud těmto připojením zabráníte, nebudete upozornění na dostupné aktualizace.";
+"SoftwareUpdateDenyConsequences" = "Pokud těmto připojením zabráníte, nebudete upozorněni na dostupné aktualizace.";
 "SoftwareUpdateGithubPurpose" = "Keka stahuje nové verze ze svého úložiště na github.com/aonez/Keka";
 "SoftwareUpdateGithubDenyConsequences" = "Pokud toto připojení zamítnete, nebudete moci stahovat nové verze Keka.";

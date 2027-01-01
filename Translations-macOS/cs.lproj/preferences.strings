@@ -114,7 +114,7 @@
 "453.title" = "Žádný";
 
 /* Class = "NSButtonCell"; title = "Show \"compress contents of folder\" items"; ObjectID = "0Am-9a-jtM"; */
-"0Am-9a-jtM.title" = "Zobrazit položku „Komprimovat obsah složky“";
+"0Am-9a-jtM.title" = "Zobrazit položku „Komprimovat složku“";
 
 /* Class = "NSButtonCell"; title = "Rename the recognized extension from the subfolder"; ObjectID = "1TK-Zy-623"; */
 "1TK-Zy-623.title" = "Přejmenovat rozpoznanou příponu z podsložky";
@@ -132,7 +132,7 @@
 "63y-ct-DNM.title" = "Automaticky vyhledávat aktualizace";
 
 /* Class = "NSMenuItem"; title = "Desktop"; ObjectID = "67Z-kB-INb"; */
-"67Z-kB-INb.title" = "Plocha"; /* TODO */
+"67Z-kB-INb.title" = "Plocha";
 
 /* Class = "NSButtonCell"; title = "Nest actions in a submenu"; ObjectID = "6bh-6N-5PP"; */
 "6bh-6N-5PP.title" = "Umístit akce do vlastní nabídky";
@@ -165,7 +165,7 @@
 "Cz9-7i-oHp.title" = "Nejnižší";
 
 /* Class = "NSTextFieldCell"; title = "Extractions use less power so even using multiple thread you can easily set this limit to two or three. Note that the target disk may suffer."; ObjectID = "DAr-Td-s5W"; */
-"DAr-Td-s5W.title" = "Rozbalování je nenáročné na energii, proto můžete i při použití více jader toto číslo nastavit na dva nebo tři. Tyto operace ale mohou zatěžovat cílový disk.";
+"DAr-Td-s5W.title" = "Rozbalování je nenáročné na energii, proto můžete i při použití více vláken toto číslo nastavit na dva nebo tři. Tyto operace ale mohou zatěžovat cílový disk.";
 
 /* Class = "NSButtonCell"; title = "Use resizable windows"; ObjectID = "DCA-p1-1uq"; */
 "DCA-p1-1uq.title" = "Použít okna s nastavitelnou velikostí";
@@ -195,10 +195,10 @@
 "GJB-94-NHl.title" = "Při běhu na baterii vždy použít nejnižší prioritu";
 
 /* Class = "NSTextFieldCell"; title = "It is recommended to only do one compression at a time if using multiple threads."; ObjectID = "Hkf-wB-gUj"; */
-"Hkf-wB-gUj.title" = "Při použití více jader doporučujeme souběžně komprimovat pouze jeden soubor.";
+"Hkf-wB-gUj.title" = "Při použití více vláken doporučujeme souběžně komprimovat pouze jeden soubor.";
 
 /* Class = "NSTextFieldCell"; title = "Those are only applied when Keka is not open"; ObjectID = "Hx2-S1-j7m"; */
-"Hx2-S1-j7m.title" = "Nastavení se uplatní pouze pokud Keka není spuštěná.";
+"Hx2-S1-j7m.title" = "Nastavení se uplatní, pouze pokud Keka není spuštěná.";
 
 /* Class = "NSMenuItem"; title = "Never"; ObjectID = "I93-7A-iSn"; */
 "I93-7A-iSn.title" = "Nikdy";
@@ -222,7 +222,7 @@
 "KDR-ag-bll.title" = "Zachovat stav karantény stažených souborů";
 
 /* Class = "NSButtonCell"; title = "Show in external volumes"; ObjectID = "KOF-7X-bQo"; */
-"KOF-7X-bQo.title" = "Zobrazovat ve výměnných svazcích";
+"KOF-7X-bQo.title" = "Zobrazovat na externích svazcích";
 
 /* Class = "NSTextFieldCell"; title = "Limit the number of threads per operation:"; ObjectID = "ND5-DN-C1H"; */
 "ND5-DN-C1H.title" = "Omezení počtu vláken na operaci:";
@@ -348,7 +348,7 @@
 "s9u-2a-b8X.title" = "Zobrazovat ikony akcí";
 
 /* Class = "NSMenuItem"; title = "Always extract compatible formats"; ObjectID = "sD5-uM-Wpa"; */
-"sD5-uM-Wpa.title" = "Vždy rozbalit známé formáty";
+"sD5-uM-Wpa.title" = "Vždy rozbalit podporované formáty";
 
 /* Class = "NSButtonCell"; title = "Enable external volumes access"; ObjectID = "sgV-AD-k4Q"; */
 "sgV-AD-k4Q.title" = "Udělit přístup k externím diskům";
@@ -360,7 +360,7 @@
 "tEH-O0-NxO.title" = "Nikdy, pokud je to možné";
 
 /* Class = "NSButtonCell"; title = "Use the default password on new compressions"; ObjectID = "u2R-2w-aOA"; */
-"u2R-2w-aOA.title" = "Pro novou komprimaci, použít výchozí heslo";
+"u2R-2w-aOA.title" = "Pro novou komprimaci použít výchozí heslo";
 
 /* Class = "NSTextFieldCell"; title = "You can also use this password from the Finder Extension's menu."; ObjectID = "vWb-gb-JBD"; */
 "vWb-gb-JBD.title" = "Toto heslo lze také použít v kontextové nabídce Finderu.";
@@ -369,7 +369,7 @@
 "wgz-2S-eXI.title" = "Rozšíření Finderu musíte povolit v  → Předvolby systému → Rozšíření.";
 
 /* Class = "NSTextFieldCell"; title = "Most operations use multiple threads. That means faster operations but also more power consumption and heat."; ObjectID = "xyb-eH-aiy"; */
-"xyb-eH-aiy.title" = "Pro většinu operací se kvůli výkonu používá více vláken. To může vést k vyšší spotřebě energie.";
+"xyb-eH-aiy.title" = "Pro většinu operací se kvůli výkonu používá více vláken. To může vést k vyšší spotřebě energie a zahřívání.";
 
 /* Class = "NSButtonCell"; title = "Maximum simultaneous extractions:"; ObjectID = "yGo-Gm-0zq"; */
 "yGo-Gm-0zq.title" = "Nejvyšší počet souběžných rozbalování:";

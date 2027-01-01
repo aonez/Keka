@@ -87,7 +87,7 @@
 "Lw7-h9-3Qh.title" = "Použít šifrování AES-256";
 
 /* Class = "NSButtonCell"; title = "Solid archive"; ObjectID = "UYy-aQ-V1a"; */
-"UYy-aQ-V1a.title" = "Ucelený archiv";
+"UYy-aQ-V1a.title" = "Souvislý archiv";
 
 /* Class = "NSTextFieldCell"; title = "Format:"; ObjectID = "dDw-7W-5ff"; */
 "dDw-7W-5ff.title" = "Formát:";
