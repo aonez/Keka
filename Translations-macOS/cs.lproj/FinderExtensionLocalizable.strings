@@ -5,8 +5,8 @@
 "Encrypt to..." = "Zašifrovat…";
 "Compress the contents of the folder here" = "Komprimovat složku";
 "Compress the contents of the folder to..." = "Komprimovat složku…";
-"Encrypt with the default password here" = "Zabezpečit výchozím heslem";
-"Encrypt with the default password to..." = "Zabezpečit výchozím heslem…";
+"Encrypt with the default password here" = "Zašifrovat výchozím heslem";
+"Encrypt with the default password to..." = "Zašifrovat výchozím heslem…";
 "Extract here" = "Rozbalit";
 "Extract to..." = "Rozbalit do…";
 "Extract to \"%@\"" = "Rozbalit do \"%@\"";

@@ -2,9 +2,9 @@
 
 //
 //
-// Language: English
+// Language: Czech
 $content_language_locale = "cs";
-// Translated by aone (erben.fr@gmail.com)
+// Translated by František Erben (erben.fr@gmail.com)
 //
 //
 // Set $show_content_bottom_translator as true if you want to appear in the bottom of the page
@@ -19,7 +19,7 @@ $ios_content_title = "archivační nástroj pro iOS";
 
 // General
 $content_download = "Získat";
-$content_issues = "Problémy";
+$content_issues = "Hlášení chyb";
 $content_help = "Nápověda";
 $content_forum = "Diskuse";
 $content_changelog = "Seznam změn";
@@ -34,8 +34,8 @@ $content_download_helper = "Pomocná aplikace";
 $content_downloading = "Kopíruje se ";
 $content_get_platform = "Stáhnout pro ";
 $content_testflight = "Pro instalaci této verze je potřeba TestFlight";
-$content_downloading_if_fails = "Pokud se stahování nespustí automaticky ";
-$content_downloading_if_fails_click_here = "klepněte zde";
+$content_downloading_if_fails = "Pokud se stahování nespustí automaticky, ";
+$content_downloading_if_fails_click_here = "klikněte zde";
 
 // Like
 $content_donation_button = "Přispět";
@@ -59,7 +59,7 @@ $content_legacy_text = 'Váš Mac může časem přestat podporovat nejnovějš�
 $content_info_title1 = "V jednoduchosti je síla";
 $content_info_title2 = "Vaše soukromí je pro nás důležité";
 $content_info_title3 = "Stále příliš velké…";
-$content_info_text1 = "Pro komprimaci souborů nemusíte ani otevírat aplikaci Keka nebo ji mít v Doku.<br />Jednoduše přetáhněte soubory a složky na ikonu nebo do otevřeného okna aplikace Keka.";
+$content_info_text1 = "Pro komprimaci souborů nemusíte ani otevírat aplikaci Keka ani ji mít v Doku.<br />Jednoduše přetáhněte soubory a složky na ikonu nebo do otevřeného okna aplikace Keka.";
 $content_info_text2 = "Sdílejte soubory bezpečněji, chraňte je heslem a šifrujte je.<br />Pro archivy 7z používejte šifrování AES-256<br />a pro archivy ZIP starší šifrování Zip 2.0.";
 $content_info_text3 = "Pokud jsou soubory příliš velké a překračují limity e-mailu, jednoduše je rozdělte na více částí.<br />Nemějte obavy, lze je opět spojit do původní podoby. :)";
 $content_info_compression = "Keka umí vytvářet tyto archivy:";
@@ -79,19 +79,19 @@ $content_info_v2_text5 = "Rozbalování, komprimace a procházení<br />odkudkol
 
 // Default app
 $content_defaultapp_title = "Nastavte aplikaci Keka jako výchozí pro práci s archivy";
-$content_defaultapp_text = 'Aplikace Keka <a href="https://github.com/aonez/Keka/wiki/Default-application">vyžaduje pomocnou aplikaci <i class="far fa-question-circle"></i></a> aby mohla být výchozí aplikací pro práci s archivy.<br />Jednoduše ji zkopírujte, rozbalte, přesuňte na plochu a spusťte.';
+$content_defaultapp_text = 'Aplikace Keka <a href="https://github.com/aonez/Keka/wiki/Default-application">vyžaduje pomocnou aplikaci <i class="far fa-question-circle"></i></a>, aby mohla být výchozí aplikací pro práci s archivy.<br />Jednoduše ji zkopírujte, rozbalte, přesuňte na plochu a spusťte.';
 
 // Terms of use
 $content_termsofuse_title = 'Licence a podmínky použití (anglicky)';
 $content_termsofuse_disclaimer = 'THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.';
 $content_termsofuse_inapp_title = 'Nákupy v aplikaci';
-$content_termsofuse_inapp = 'Verze aplikace Keka pro App Store nabízí nákupy v aplikaci jako cestu k udržení podpory vývoje projektu, podobně jako <a href="https://www.keka.io/#lovekeka">PayPal/Sponzoring na webu</a>. Tato podpora je dobrovolná a nezaručuje vývoj nových vlastností aplikace.';
+$content_termsofuse_inapp = 'Verze aplikace Keka pro App Store nabízí nákupy v aplikaci jako způsob, jak dlouhodobě podporovat vývoj projektu, podobně jako <a href="https://www.keka.io/#lovekeka">PayPal/Sponzoring na webu</a>. Tato podpora je dobrovolná a nezaručuje vývoj nových funkcí aplikace.';
 
 // Privacy Policy
-$content_privacypolicy_title = 'Ochrana soukromí';
+$content_privacypolicy_title = 'Ochrana osobních údajů';
 $content_privacypolicy_content = 'Aplikace Keka neodesílá žádná data uložená ve vašem počítači.';
 $content_privacypolicy_MAS = 'Verze z App Store nemá přístup k síťovým rozhraním.';
-$content_privacypolicy_WEB = 'Webová verze používá pro aktualizaci Sparkle (lze vypnout). Tato součást přistupuje k internetu výhradně za účelem ověření dostupnosti nové verze a jejího stažení. Tato součást nikdy neukládá ani nesdílí žádné informace, dokonce ani <a href="https://sparkle-project.org/documentation/system-profiling/">anonymní data profilu systému</a>, která byla povolena ve velmi ranných verzích (starší než 1.0.0), ale nikdy použita.';
+$content_privacypolicy_WEB = 'Webová verze používá pro aktualizaci Sparkle (lze vypnout). Tato součást přistupuje k internetu výhradně za účelem ověření dostupnosti nové verze a jejího stažení. Tato součást nikdy neukládá ani nesdílí žádné informace, dokonce ani <a href="https://sparkle-project.org/documentation/system-profiling/">anonymní data profilu systému</a>, která byla povolena ve velmi raných verzích (starší než 1.0.0), ale nikdy použita.';
 
 // Main content of the page
 $content_context_menu = "Kontextová nabídka";

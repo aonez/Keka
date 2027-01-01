@@ -12,7 +12,7 @@
 "OE7-1P-wlg.title" = "a";
 
 /* Class = "NSButtonCell"; title = "Send a tip"; ObjectID = "WjZ-gs-QMb"; */
-"WjZ-gs-QMb.title" = "Příspět";
+"WjZ-gs-QMb.title" = "Přispět";
 
 /* Class = "NSTextFieldCell"; title = "Terms of Use"; ObjectID = "Zyi-xe-LEG"; */
 "Zyi-xe-LEG.title" = "Podmínky použití";
@@ -24,7 +24,7 @@
 "ePd-aV-Xmv.title" = "Měsíčně";
 
 /* Class = "NSButtonCell"; title = "Occasionally ask to rate Keka in the Mac App Store"; ObjectID = "h7M-VN-RPh"; */
-"h7M-VN-RPh.title" = "Občas vyzvat k ohodnocení aplikace Keka na Mac App Store";
+"h7M-VN-RPh.title" = "Občas vyzvat k ohodnocení aplikace Keka v Mac App Store";
 
 /* Class = "NSButtonCell"; title = "Restore purchases"; ObjectID = "tV1-R5-wzr"; */
 "tV1-R5-wzr.title" = "Obnovit nákupy";

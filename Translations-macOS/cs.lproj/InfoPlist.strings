@@ -3,14 +3,14 @@
 "NSHumanReadableCopyright" = "Copyright © 2009-2026 aONe";
 
 /* Spotlight keywords */
-"MDItemKeywords" = "Komprese, Dekomprese, Extrakce, Archivátor, Unarchiver, Rozšířit, Šifrování, Dešifrování, Archivy, Soubory";
+"MDItemKeywords" = "Komprese, Dekomprese, Extrakce, Archivátor, Unarchiver, Rozbalit, Šifrování, Dešifrování, Archivy, Soubory";
 
 /* Access request descriptions */
 "NSDesktopFolderUsageDescription" = "Keka potřebuje pro práci s těmito soubory přístup ke složce Plocha.";
 "NSDocumentsFolderUsageDescription" = "Keka potřebuje pro práci s těmito soubory přístup ke složce Dokumenty.";
 "NSDownloadsFolderUsageDescription" = "Keka potřebuje pro práci s těmito soubory přístup ke složce Stahování.";
 "NSNetworkVolumesUsageDescription" = "Keka potřebuje pro práci s těmito soubory přístup k síťovým svazkům.";
-"NSRemovableVolumesUsageDescription" = "Keka potřebuje pro práci s těmito soubory přístup k výměnným svazkům.";
+"NSRemovableVolumesUsageDescription" = "Keka potřebuje pro práci s těmito soubory přístup k externím svazkům.";
 
 /* File types */
 "7Z Archive" = "Archiv 7Z";
@@ -65,7 +65,7 @@
 "Safari extension" = "Rozšíření Safari";
 "ACE Archive" = "Archiv ACE";
 "XIP Secure Archive" = "Zabezpečený archiv XIP";
-"XAR Archive" = "XAR Archive";
+"XAR Archive" = "Archiv XAR";
 "Electronic Book" = "Elektronická kniha";
 "Apple Archive" = "Archiv Apple";
 "Apple Encrypted Archive" = "Šifrovaný archiv Apple";
